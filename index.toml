@@ -21,8 +21,28 @@ file = "config/recreative/reorder.json"
 hash = "3bbd3d311ae9f8d80542f54c2f1c4acedefaed15d012b04369348180a069cd1b"
 
 [[files]]
+file = "config/tabatelier/layouts.json"
+hash = "e99a0fd2c509d1586036c10af4e045aaccfee2def568f508867c550995bcc20c"
+
+[[files]]
+file = "config/tabatelier/textures/loconautics - Copy.png"
+hash = "824d735ca74e9bc8ea35161692f27702bd7be27016249419e91322dc90c5d76d"
+
+[[files]]
+file = "config/tabatelier/textures/loconautics.png"
+hash = "8812b7080b4d8245cebe1591093f3bbb86affcfd4ba11e58d429792922444eef"
+
+[[files]]
 file = "config/wakes-client.toml"
 hash = "4f65fd6f50e5e900035e97191df2e70dffd50feb1db7fb9a1a27e04d96a670a0"
+
+[[files]]
+file = "mods/CreativeTab-DuplicateGuard-1.1.0.jar"
+hash = "9e2709f3828c8a9509db52d1cf4e333d215cc6c97024136a36f3cc668e98cf4f"
+
+[[files]]
+file = "mods/TabAtelier-SearchFix-mixin-1.0.0.jar"
+hash = "62557c924f292abbc2616b502de1a00c527445fa8df31978016cb3ceda9afb99"
 
 [[files]]
 file = "mods/advancedperipherals.pw.toml"
@@ -76,7 +96,7 @@ metafile = true
 
 [[files]]
 file = "mods/burnt-basic.pw.toml"
-hash = "e06ede2bd5cc90b5ee22dba28a70f3ea765af721f0368366c6c9317c8db17f96"
+hash = "a8621a014d410e07a69a99e2a27570c0f48438cd7c6c5a0d666134f4fbea8b4f"
 metafile = true
 
 [[files]]
@@ -144,7 +164,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlling.pw.toml"
-hash = "65c8086d2ec3d39acc7bd36c7a0306ccc43b602b38fa07d13291bc478ef7dfff"
+hash = "457183ffa57dbc41080df031a87117e511b6d5fa5c488bf21bbd2c02cb0c919b"
 metafile = true
 
 [[files]]
@@ -174,7 +194,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-aeronautics-throwable-rope-connector.pw.toml"
-hash = "39bfadb1643b44765924d8f91e1c11b92fce848e6dee2d1e419a217ff618381b"
+hash = "1283aeb6a6a1c29a5918929e0865f02b21a05bd082977b48bfb8c2f599e1f62b"
 metafile = true
 
 [[files]]
@@ -219,7 +239,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-connected.pw.toml"
-hash = "6ac362d60bc8b13e03a5b6b9cdf9c7676f65d3e89e87c66f18514e7ee164cdb0"
+hash = "9a8d8543f796a15a67f2e03acb9395cda6eadfe6d6a69a0e5cf479c60b3245ff"
 metafile = true
 
 [[files]]
@@ -249,7 +269,12 @@ metafile = true
 
 [[files]]
 file = "mods/create-electro-energetics.pw.toml"
-hash = "ba0ba3de006a335fe6f3cda60b5354aede8658626826df9dcfce67f77b17ae5a"
+hash = "d9da6eb607351b0667e98eca68ff3fe3e5106cded14cb9c089147528d2fc35bb"
+metafile = true
+
+[[files]]
+file = "mods/create-electro-extras.pw.toml"
+hash = "8a4a6efd5f1c32780645121bc0a27c9b7fd0ad765cd520cf50dd9581b05c6695"
 metafile = true
 
 [[files]]
@@ -279,12 +304,12 @@ metafile = true
 
 [[files]]
 file = "mods/create-propulsion-simulated.pw.toml"
-hash = "f82cdd570cb4f6bd9b87a6a30c5e5ecc23125dfcecc715d4950a17301de8c58a"
+hash = "50276a346ef873e29358c451a9d5cfc966c25b10ec8d9a39795c597aa5007549"
 metafile = true
 
 [[files]]
 file = "mods/create-radars.pw.toml"
-hash = "422219fcb3ec4002c6976e00282cfb0afb6eda2c5fe61e06081f492403b7270e"
+hash = "6b4dec337714fc0a642b808627c7d67f183ed48c47229fa7381026d68b78607e"
 metafile = true
 
 [[files]]
@@ -332,6 +357,11 @@ hash = "e5052e0fcba9af1e3c6c0734829b441bc5a23012108bf203ca01825ca12ff6b1"
 metafile = true
 
 [[files]]
+file = "mods/diegesis-api.pw.toml"
+hash = "cda3fce14b3bb01b9718651ee863ebf7364fd5ff4b4988ac2eb9149808bc87d2"
+metafile = true
+
+[[files]]
 file = "mods/discord-chat-connect.pw.toml"
 hash = "4a0c9d2fc47c2466ec49e1c2ef5afaf6f6ec7ff207f99380d0b44e2cf15c5e4b"
 metafile = true
@@ -367,6 +397,11 @@ hash = "fa75bc9892a1b20fcb98b1eed26e758f74f8672664e0d6bb78ab7216799c1f04"
 metafile = true
 
 [[files]]
+file = "mods/fancytabsections.pw.toml"
+hash = "5065f48cf2d1ed74d48c04a363434e5ffdf22352516f724ccad2853e4cd1375a"
+metafile = true
+
+[[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
 metafile = true
@@ -379,6 +414,11 @@ metafile = true
 [[files]]
 file = "mods/forgified-fabric-api.pw.toml"
 hash = "981e52e1c4a97465921342f556cced335c6c75cdb050e9fc528d52cf4ff88b79"
+metafile = true
+
+[[files]]
+file = "mods/handson-delight.pw.toml"
+hash = "8186d6c8cbec9295429b3de4efafb782ef973c5dffcde6606eccfa58740df831"
 metafile = true
 
 [[files]]
@@ -418,12 +458,22 @@ metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "76b516dbbd798b74314c421a73144ea2b1f21bb52183602310dfc241da00b1ed"
+hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
 metafile = true
 
 [[files]]
 file = "mods/just-zoom.pw.toml"
 hash = "358d56fc623c731977f8c58253b9046d22c5a868b72d08defb3ee63c09aef697"
+metafile = true
+
+[[files]]
+file = "mods/kaleidoscope-compat.pw.toml"
+hash = "07e6db970b33163df85b1cc1259ddd54c1ea63671087bbc15486a07bd8ea7ead"
+metafile = true
+
+[[files]]
+file = "mods/kaleidoscope-cookery.pw.toml"
+hash = "7e8f8dcb55217a6f260fbbbb2079a4c515cf3fc88f6af258669410c5b411d84a"
 metafile = true
 
 [[files]]
@@ -462,6 +512,11 @@ hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
 metafile = true
 
 [[files]]
+file = "mods/loconautics.pw.toml"
+hash = "310b6b4073500a52c4f5162d6808b8e3153b1d48de665782e7adfedc88985e9b"
+metafile = true
+
+[[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "f1fecbcbee6806a14efb3bd38ccf10166b48004967fbe72b6c31224e5e9fc5ea"
 metafile = true
@@ -478,12 +533,12 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "ef65836e005bd42a0f40df30a94eba1ad7ee5ed3194b11eafbeadc64edb44252"
+hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
 metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "b14b3d7f88512f23bccca8e2f133e52e84307679b6eba4e818ce13e8f87e503d"
+hash = "f1bfac09f701fe8ac07b10bfc3c811e951611c770cd62b4d8b60eb4ead939ef6"
 metafile = true
 
 [[files]]
@@ -566,7 +621,7 @@ hash = "22cf5579fbc67af2ac84358af3c390c6235fabd6cd6cc3828021349b588f4bdb"
 metafile = true
 
 [[files]]
-file = "mods/recreative-neoforge-1.21.1-1.5.0-patched.jar"
+file = "mods/recreative-neoforge-1.21.1-1.5.0-patched.jar.disabled"
 hash = "5c7cd4b2fc1a4a680ff7c25e7f5d4e903b96cfa9bedd9ea8cd2c1675d3303a4a"
 
 [[files]]
@@ -667,6 +722,15 @@ metafile = true
 file = "mods/ssrd.pw.toml"
 hash = "902b9f7cae33327dfb12e7a2dd454b20625644ce3c760d21b985e75e18a57e7c"
 metafile = true
+
+[[files]]
+file = "mods/tab-atelier.pw.toml"
+hash = "acf75b0933e9cae4f72e02fa416206aaa44710a8959a1634221f34cc948cd16d"
+metafile = true
+
+[[files]]
+file = "mods/tabatelierfix-1.0.0.jar"
+hash = "660454ffee9ef50a2c1a6a001a6980b1bdd60644f44d2f84b1ed06b8f261682c"
 
 [[files]]
 file = "mods/tfmg-community-edition.pw.toml"

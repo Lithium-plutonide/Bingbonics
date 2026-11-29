@@ -1,0 +1,13 @@
+name = "Tab Atelier"
+filename = "TabAtelier-1.21.1-0.6.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/g2WfXZqF/versions/H5fge5sF/TabAtelier-1.21.1-0.6.0.jar"
+hash-format = "sha512"
+hash = "7879d76a5366c4436fc211fefbe7e4f914d2d1fe0dfe308e06d2a641bf9a051bfacec1ff263d87d911ccba30d1332fd05aed7aa4ea2cc8e18cdef3a1f96f5e06"
+
+[update]
+[update.modrinth]
+mod-id = "g2WfXZqF"
+version = "H5fge5sF"
