@@ -22,7 +22,7 @@ hash = "3bbd3d311ae9f8d80542f54c2f1c4acedefaed15d012b04369348180a069cd1b"
 
 [[files]]
 file = "config/tabatelier/layouts.json"
-hash = "e99a0fd2c509d1586036c10af4e045aaccfee2def568f508867c550995bcc20c"
+hash = "cd06a7e96bc15199a238ec585c6e163cf8a01c677fc188e5886fc6cc16ef4477"
 
 [[files]]
 file = "config/tabatelier/textures/loconautics - Copy.png"
@@ -48,6 +48,14 @@ hash = "62557c924f292abbc2616b502de1a00c527445fa8df31978016cb3ceda9afb99"
 file = "mods/advancedperipherals.pw.toml"
 hash = "b2890f92c87f48cb45a0d8053f69afdbee6ce828c07cd0d7d4c3fd7c201e3eb0"
 metafile = true
+
+[[files]]
+file = "mods/aerowarptics-1.4.0.jar.disabled"
+hash = "b395fef4f8b1f5959e1588ac083d1de19e3ab85f55b84c37a4b25184575e1993"
+
+[[files]]
+file = "mods/aerowarptics_shapefix-1.0.2.jar.disabled"
+hash = "7a8d59d9b96f3d58899739220ff1d959911df8473fa80c8aaaaf2def1719e9a1"
 
 [[files]]
 file = "mods/ai-improvements.pw.toml"
@@ -81,7 +89,7 @@ metafile = true
 
 [[files]]
 file = "mods/balm.pw.toml"
-hash = "fc8954e0d3fa66b917d2c84ee04d07b073a9eb6f719d09e1ff85527c1d61a10e"
+hash = "a680f13dea4ffe89f04607877ea30ed670097500ca16ecbfaa72af8b4f547ea7"
 metafile = true
 
 [[files]]
@@ -135,7 +143,7 @@ metafile = true
 
 [[files]]
 file = "mods/colorwheel.pw.toml"
-hash = "1c5d8621fdb78595980b95e37c259547424b2cd19eb3f1c01e34aa844a3d7b82"
+hash = "d63e2017227cd3a617bf4c1d4c7e1f96ad716be79ec14c384abc7f842218e7c1"
 metafile = true
 
 [[files]]
@@ -180,6 +188,11 @@ metafile = true
 [[files]]
 file = "mods/create-aeronautics-climbable-rope.pw.toml"
 hash = "c73ce549af38d330204d65ee56ab8967a52985bb1a91bb1b53ed9abf37a61051"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-compatability.pw.toml"
+hash = "d66f3ca71587c7ab8076f4a0154b0d3aa2f043c29c6373f2b8b2e5d6c3c3e91f"
 metafile = true
 
 [[files]]
@@ -304,7 +317,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-propulsion-simulated.pw.toml"
-hash = "50276a346ef873e29358c451a9d5cfc966c25b10ec8d9a39795c597aa5007549"
+hash = "b577c9af1b50462a1a6ac81c41dc31812df51fafeccfe7a60a8fedf5fe302fba"
 metafile = true
 
 [[files]]
@@ -348,6 +361,10 @@ hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
 metafile = true
 
 [[files]]
+file = "mods/create_expeditions-0.9.1.jar.disabled"
+hash = "cc4838aac8b660bfec44ba392abd175846180a14317189c70e13952f9534a118"
+
+[[files]]
 file = "mods/create_radars_nbtac_fix-1.1.jar"
 hash = "6ae283d9abc861e8f761886d3545e34310f66f8db6bcf56ff6e20767f7a299bb"
 
@@ -358,7 +375,7 @@ metafile = true
 
 [[files]]
 file = "mods/diegesis-api.pw.toml"
-hash = "cda3fce14b3bb01b9718651ee863ebf7364fd5ff4b4988ac2eb9149808bc87d2"
+hash = "e4a42fe2d0e80389b4730ef4c02f354613b4aa23083b955cf0fcbaaf79d5b15c"
 metafile = true
 
 [[files]]
@@ -368,7 +385,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "0c20fea3407ed0db85b4b171f1820a24987f2659946fadd30bae044205041b09"
+hash = "7857e325dbb9122e5fcbb0026529c838f6bccb512f8d59c4e1c7caec9c6009b8"
 metafile = true
 
 [[files]]
@@ -388,7 +405,7 @@ metafile = true
 
 [[files]]
 file = "mods/essential.pw.toml"
-hash = "f8838d0a7bb75692888f9725651dc83548789f10adf4e8099d38dfe11ff99ac9"
+hash = "afa3bd642c5e2c189221f93087191dc1b80fb84a7fe4ac207fffbb772a503249"
 metafile = true
 
 [[files]]
@@ -417,8 +434,17 @@ hash = "981e52e1c4a97465921342f556cced335c6c75cdb050e9fc528d52cf4ff88b79"
 metafile = true
 
 [[files]]
+file = "mods/gangway_frames-1.21.1-neoforge-0.2.6-perf.jar"
+hash = "1b54d6cb66828abe766fdb1385840046ac9a7451a64794088a5401915ef8704b"
+
+[[files]]
+file = "mods/geckolib.pw.toml"
+hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
+metafile = true
+
+[[files]]
 file = "mods/handson-delight.pw.toml"
-hash = "8186d6c8cbec9295429b3de4efafb782ef973c5dffcde6606eccfa58740df831"
+hash = "52f2b661103d82d008a16db140cb14d777b218cb7632a5cd249753c151fd774e"
 metafile = true
 
 [[files]]
@@ -538,7 +564,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "f1bfac09f701fe8ac07b10bfc3c811e951611c770cd62b4d8b60eb4ead939ef6"
+hash = "bb5f6ca342d78b5ca5a1c1fd0d31f0be6af40c0a9355fd5a75ee275c4b93e1c8"
 metafile = true
 
 [[files]]
@@ -769,7 +795,7 @@ metafile = true
 
 [[files]]
 file = "mods/waystones.pw.toml"
-hash = "870219130f6ab3005d0ed77ff73070074bd2780f09ef67f57d5d9a2199b40e9f"
+hash = "13cf7527bae1c7fee5228544367577fb7fc56cb85d2e02dd0d2afc30857e91f7"
 metafile = true
 
 [[files]]
