@@ -361,10 +361,6 @@ hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
 metafile = true
 
 [[files]]
-file = "mods/create_expeditions-0.9.1.jar.disabled"
-hash = "cc4838aac8b660bfec44ba392abd175846180a14317189c70e13952f9534a118"
-
-[[files]]
 file = "mods/create_radars_nbtac_fix-1.1.jar"
 hash = "6ae283d9abc861e8f761886d3545e34310f66f8db6bcf56ff6e20767f7a299bb"
 
@@ -372,6 +368,10 @@ hash = "6ae283d9abc861e8f761886d3545e34310f66f8db6bcf56ff6e20767f7a299bb"
 file = "mods/createaddition.pw.toml"
 hash = "e5052e0fcba9af1e3c6c0734829b441bc5a23012108bf203ca01825ca12ff6b1"
 metafile = true
+
+[[files]]
+file = "mods/dbwfix-1.0.0.jar"
+hash = "ba1040cfc255ee24345209d76841c8682a86e62efabda4718cca20a4a4449817"
 
 [[files]]
 file = "mods/diegesis-api.pw.toml"
