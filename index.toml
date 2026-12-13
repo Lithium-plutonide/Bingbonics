@@ -399,6 +399,10 @@ hash = "5dd17d292d4144ff660f69af9172ccc0d7dbd2fecba8dcf069f954d056fadaab"
 metafile = true
 
 [[files]]
+file = "mods/electroextras_bulbfix-1.0.0.jar"
+hash = "3b26d32c4a62db4bf6e94cf867385065ff2e7e1284082a08f60992a41c9ed368"
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "2245e143a7f25789d22a1807aeb0b240aba3bf542fe280d5759de9c49c48c564"
 metafile = true

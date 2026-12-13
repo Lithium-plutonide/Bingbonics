@@ -1,11 +1,11 @@
 name = "Bingbonics"
-version = "1.1.9"
+version = "1.1.10"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "e60d6d844278921286b62512f41c43e88895929d5b1c6f8cc1773a3f4cedbfba"
+hash = "2acbd862c2d87177d8263003517f8bc110f2401a1cb590c4a7d4917be428a02d"
 
 [versions]
 minecraft = "1.21.1"
