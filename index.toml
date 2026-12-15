@@ -127,6 +127,10 @@ hash = "bef7f46e38b038b0ee236735061002f26eebc05da8ffabd14819cd9c31b312ec"
 metafile = true
 
 [[files]]
+file = "mods/cee_copy_compat-1.0.0.jar"
+hash = "57cdefccfbcb54a302d43ee05e42d6039ebdbb2f34d099e254154cb02c29a1f5"
+
+[[files]]
 file = "mods/citadel-1.21.1-port.pw.toml"
 hash = "80d7af83c244304212b8d95ab2e3525b3eeae02f31e41474c2cdec2f4d370723"
 metafile = true
