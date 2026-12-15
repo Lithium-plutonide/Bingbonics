@@ -551,6 +551,14 @@ hash = "310b6b4073500a52c4f5162d6808b8e3153b1d48de665782e7adfedc88985e9b"
 metafile = true
 
 [[files]]
+file = "mods/loconautics_bogey_height_fix-1.0.0.jar"
+hash = "945d521f0a549a72bdf16dc2050f1ff12a075f389b294aee34f808882889d0e1"
+
+[[files]]
+file = "mods/loconautics_bogey_paste_fix-1.0.0.jar"
+hash = "5ec8ebf61f9e0ab973acb2695239c4d4ef09f04764d5108e4bcdbbe0f8543225"
+
+[[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "f1fecbcbee6806a14efb3bd38ccf10166b48004967fbe72b6c31224e5e9fc5ea"
 metafile = true
